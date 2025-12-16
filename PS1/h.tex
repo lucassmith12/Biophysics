@@ -1,0 +1,26 @@
+\documentclass{article}
+\begin{document}
+We are given:
+\[\tau_{1D+3D}=M(t_{slide} + t_{3D jump})\]
+We have that
+\[M=\frac{1}{\rho}, \rho \approx \frac{c\sqrt{\frac{2D_{slide}}{\gamma}}}{N}, t_{slide} = \frac{1}{\gamma},t_{3D jump} = 0.008s \]
+We thus find:
+\[\tau_{1D+3D}=\frac{N}{c\sqrt{\frac{2D_{slide}}{\gamma}}}(\frac{1}{\gamma}+0.008s)\]
+Using \(A=\frac{N}{c\sqrt{2D_{slide}}}\) we can set the first derivative to 0 and solve
+\[\tau_{1D+3D}=A\frac{1}{\gamma^{0.5}} + 0.008\gamma^{0.5}\]
+\[\frac{d\tau}{d\gamma} = 0 = \frac{-1}{2\gamma^{1.5}}+\frac{0.004}{\gamma^{0.5}}\]
+\[1=0.008\gamma\]
+\[\gamma = \frac{1}{0.008}\]
+\[\gamma = 125\]
+This coincides with our experimental results. Somewhere between gammas of 100 and 1000, the protein began taking longer to find the target.
+
+Using the experimental value of \(\tau_{1D+3D}=0.88\) at \(\gamma=100\), with \(N=1000 nm\) and \(2D_{slide}=10^4\), we will derive c. 
+\[\tau_{1D+3D}=\frac{N}{c\sqrt{\frac{2D_{slide}}{\gamma}}}(\frac{1}{\gamma}+0.008s)\]
+\[\tau_{1D+3D}=\frac{1000}{c\sqrt{\frac{2*10^4}{100}}}(\frac{1}{100}+0.008s)\]
+\[0.88=\frac{1000}{c*14.14}(0.01+0.008)\]
+\[0.88=\frac{1000}{c*14.14}(0.018)\]
+\[c=\frac{1000*0.018}{0.88*14.14}\]
+\[c=1.45\]
+
+
+\end{document}

@@ -1,0 +1,13 @@
+\documentclass{article}
+\begin{document}
+
+Given probability \(\gamma\) of detachment, we have a geometric distribution for the number of steps \(n\) before detachment:
+\[P(n) = (1 - \gamma)^{n-1} \gamma\]
+The expected number of steps before detachment is:
+\[E[n] = \sum_{n=1}^{\infty} n P(n) = \sum_{n=1}^{\infty} n (1 - \gamma)^{n-1} \gamma\]
+Using the formula for the expected value of a geometric distribution, we find:
+\[E[n] = \frac{1}{\gamma}\]
+So:
+\[t_{slide} = \frac{1}{\gamma}\]
+
+\end{document}
